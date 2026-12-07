@@ -35,7 +35,7 @@
     "fast-glob": "^3.3.2",
     "js-yaml": "^4.1.0",
     "markdown-it-anchor": "^10.1.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prismjs": "1.30.0",
     "rss-parser": "^3.13.0"
   },
